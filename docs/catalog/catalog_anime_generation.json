@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T06:06:51Z",
+  "generated_at": "2026-12-05T19:53:28Z",
   "titles": [
     {
       "ag_id": "ts517188",
@@ -122,7 +122,7 @@
         "Mistero",
         "Action & Adventure"
       ],
-      "rating": 7.65,
+      "rating": 7.7,
       "audio_locales": [
         "en-US",
         "es",
@@ -307,7 +307,7 @@
         "Sci-Fi & Fantasy",
         "Animazione"
       ],
-      "rating": 8.513,
+      "rating": 8.512,
       "audio_locales": [
         "it-IT"
       ],
@@ -437,34 +437,6 @@
       "episode_count": 300
     },
     {
-      "ag_id": "ts44897",
-      "title": "Lady Oscar",
-      "year": 1979,
-      "matched_crunchyroll_id": null,
-      "external_ids": {
-        "tmdb_id": 32676,
-        "tmdb_type": "tv"
-      },
-      "description_it": "La serie è ambientata in Francia, negli ultimi anni dell'Ancien Régime, e racconta in maniera dettagliata la vita nella corte di Versailles e gli anni della rivoluzione del 1789.",
-      "poster_tall": "https://image.tmdb.org/t/p/original/298vDDqeAcWhnYB6YRBFMRw1aJN.jpg",
-      "poster_wide": "https://image.tmdb.org/t/p/original/v73PtemCeebGae3ebvds3VCrHhc.jpg",
-      "genres": [
-        "Animazione",
-        "Dramma"
-      ],
-      "rating": 8.3,
-      "audio_locales": [
-        "it-IT"
-      ],
-      "subtitle_locales": [
-        "it-IT"
-      ],
-      "languages_assumed": false,
-      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8251264b-11c2-44f6-8590-ce33c4591afd",
-      "maturity_rating": "14+",
-      "episode_count": 40
-    },
-    {
       "ag_id": "ts37899",
       "title": "Overlord",
       "year": 2015,
@@ -495,23 +467,22 @@
       "episode_count": 52
     },
     {
-      "ag_id": "ts27309",
-      "title": "Paranoia Agent",
-      "year": 2004,
+      "ag_id": "ts44897",
+      "title": "Lady Oscar",
+      "year": 1979,
       "matched_crunchyroll_id": null,
       "external_ids": {
-        "tmdb_id": 9343,
+        "tmdb_id": 32676,
         "tmdb_type": "tv"
       },
-      "description_it": "Un bambino di scuola elementare soprannominato \"Shonen Bat\" gira in pattini a rotelle e attacca la gente con la sua mazza d'oro piegata. Due investigatori avviano le indagini in modo da impedire a questo bambino di fare altri attacchi, ma scopriranno presto... che questo caso è molto più di quanto loro possano immaginare.",
-      "poster_tall": "https://image.tmdb.org/t/p/original/5YtfsLvQaisPGmZ8ZoMxNKsITQw.jpg",
-      "poster_wide": "https://image.tmdb.org/t/p/original/6ugaYfLhkEyVXzw4EYawMIV30qx.jpg",
+      "description_it": "La serie è ambientata in Francia, negli ultimi anni dell'Ancien Régime, e racconta in maniera dettagliata la vita nella corte di Versailles e gli anni della rivoluzione del 1789.",
+      "poster_tall": "https://image.tmdb.org/t/p/original/298vDDqeAcWhnYB6YRBFMRw1aJN.jpg",
+      "poster_wide": "https://image.tmdb.org/t/p/original/v73PtemCeebGae3ebvds3VCrHhc.jpg",
       "genres": [
         "Animazione",
-        "Mistero",
-        "Sci-Fi & Fantasy"
+        "Dramma"
       ],
-      "rating": 7.864,
+      "rating": 8.3,
       "audio_locales": [
         "it-IT"
       ],
@@ -519,9 +490,9 @@
         "it-IT"
       ],
       "languages_assumed": false,
-      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ebaf3fc-812c-7f3b-d0c6-c7e4c4516845",
+      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8251264b-11c2-44f6-8590-ce33c4591afd",
       "maturity_rating": "14+",
-      "episode_count": 13
+      "episode_count": 40
     },
     {
       "ag_id": "ts461952",
@@ -582,6 +553,35 @@
       "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d2bb295e-936e-9050-7fc8-e72e21400d49",
       "maturity_rating": "14+",
       "episode_count": 39
+    },
+    {
+      "ag_id": "ts27309",
+      "title": "Paranoia Agent",
+      "year": 2004,
+      "matched_crunchyroll_id": null,
+      "external_ids": {
+        "tmdb_id": 9343,
+        "tmdb_type": "tv"
+      },
+      "description_it": "Un bambino di scuola elementare soprannominato \"Shonen Bat\" gira in pattini a rotelle e attacca la gente con la sua mazza d'oro piegata. Due investigatori avviano le indagini in modo da impedire a questo bambino di fare altri attacchi, ma scopriranno presto... che questo caso è molto più di quanto loro possano immaginare.",
+      "poster_tall": "https://image.tmdb.org/t/p/original/5YtfsLvQaisPGmZ8ZoMxNKsITQw.jpg",
+      "poster_wide": "https://image.tmdb.org/t/p/original/6ugaYfLhkEyVXzw4EYawMIV30qx.jpg",
+      "genres": [
+        "Animazione",
+        "Mistero",
+        "Sci-Fi & Fantasy"
+      ],
+      "rating": 7.864,
+      "audio_locales": [
+        "it-IT"
+      ],
+      "subtitle_locales": [
+        "it-IT"
+      ],
+      "languages_assumed": false,
+      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5ebaf3fc-812c-7f3b-d0c6-c7e4c4516845",
+      "maturity_rating": "14+",
+      "episode_count": 13
     },
     {
       "ag_id": "ts25996",
@@ -694,36 +694,6 @@
       "episode_count": 32
     },
     {
-      "ag_id": "ts311625",
-      "title": "Tenken - Reincarnato in una spada",
-      "year": 2022,
-      "matched_crunchyroll_id": null,
-      "external_ids": {
-        "tmdb_id": 134667,
-        "tmdb_type": "tv"
-      },
-      "description_it": "Un essere umano si reincarna in un mondo fantasy come spada magica senziente. A trovarlo sarà Fran, una giovane appartenente a una stirpe vessata e discriminata. I due stringono un legame, e lo strano duo parte all'avventura per realizzare il sogno che la ragazza ha ereditato dai suoi defunti genitori: diventare più forte ed evolvere, cosa considerata impossibile per la sua stirpe.",
-      "poster_tall": "https://image.tmdb.org/t/p/original/pQtQh6v0dwajwf3bvHPx9n1ZyPa.jpg",
-      "poster_wide": "https://image.tmdb.org/t/p/original/tHw8g1EaikMei0he3UOvMH8Xbcl.jpg",
-      "genres": [
-        "Animazione",
-        "Commedia",
-        "Sci-Fi & Fantasy"
-      ],
-      "rating": 7.3,
-      "audio_locales": [
-        "it-IT",
-        "ja-JP"
-      ],
-      "subtitle_locales": [
-        "it-IT"
-      ],
-      "languages_assumed": false,
-      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ea44e2b0-aeff-4059-9bfd-a17c4841cfcd",
-      "maturity_rating": "14+",
-      "episode_count": 24
-    },
-    {
       "ag_id": "ts35578",
       "title": "DanMachi - Familia Myth - È sbagliato cercare di incontrare ragazze in un Dungeon?",
       "year": 2015,
@@ -790,6 +760,36 @@
       "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2b69b9e6-cae2-44ac-9482-dc1a30910d66",
       "maturity_rating": "14+",
       "episode_count": 26
+    },
+    {
+      "ag_id": "ts311625",
+      "title": "Tenken - Reincarnato in una spada",
+      "year": 2022,
+      "matched_crunchyroll_id": null,
+      "external_ids": {
+        "tmdb_id": 134667,
+        "tmdb_type": "tv"
+      },
+      "description_it": "Un essere umano si reincarna in un mondo fantasy come spada magica senziente. A trovarlo sarà Fran, una giovane appartenente a una stirpe vessata e discriminata. I due stringono un legame, e lo strano duo parte all'avventura per realizzare il sogno che la ragazza ha ereditato dai suoi defunti genitori: diventare più forte ed evolvere, cosa considerata impossibile per la sua stirpe.",
+      "poster_tall": "https://image.tmdb.org/t/p/original/pQtQh6v0dwajwf3bvHPx9n1ZyPa.jpg",
+      "poster_wide": "https://image.tmdb.org/t/p/original/tHw8g1EaikMei0he3UOvMH8Xbcl.jpg",
+      "genres": [
+        "Animazione",
+        "Commedia",
+        "Sci-Fi & Fantasy"
+      ],
+      "rating": 7.3,
+      "audio_locales": [
+        "it-IT",
+        "ja-JP"
+      ],
+      "subtitle_locales": [
+        "it-IT"
+      ],
+      "languages_assumed": false,
+      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ea44e2b0-aeff-4059-9bfd-a17c4841cfcd",
+      "maturity_rating": "14+",
+      "episode_count": 24
     },
     {
       "ag_id": "ts354570",
@@ -921,7 +921,7 @@
         "Mistero",
         "Crime"
       ],
-      "rating": 7.7,
+      "rating": 7.721,
       "audio_locales": [
         "it-IT"
       ],
@@ -1700,7 +1700,7 @@
         "Animazione",
         "Fantasy"
       ],
-      "rating": 6.2,
+      "rating": 6.242,
       "audio_locales": [
         "it-IT"
       ],
@@ -2446,6 +2446,34 @@
       "episode_count": 13
     },
     {
+      "ag_id": "ts74597",
+      "title": "Ken il guerriero: Le origini del mito",
+      "year": 2006,
+      "matched_crunchyroll_id": null,
+      "external_ids": {
+        "tmdb_id": 68203,
+        "tmdb_type": "tv"
+      },
+      "description_it": "La serie è un prequel di Ken il guerriero e narra le avventure dello zio di Kenshiro, che porta lo stesso nome, nell'Asia della fine degli anni trenta, proprio quando le tensioni mondiali stanno per esplodere dando origine alla seconda guerra mondiale.",
+      "poster_tall": "https://image.tmdb.org/t/p/original/h2FCvbUYCSDry9CYSbwSsQrfz2t.jpg",
+      "poster_wide": "https://image.tmdb.org/t/p/original/4nLAxP3d2KdEN0hDPqu2rra5s6u.jpg",
+      "genres": [
+        "Animazione",
+        "Action & Adventure"
+      ],
+      "rating": 6.7,
+      "audio_locales": [
+        "it-IT"
+      ],
+      "subtitle_locales": [
+        "it-IT"
+      ],
+      "languages_assumed": false,
+      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.08cfd8f7-1eab-4220-8d05-93f12548fb29",
+      "maturity_rating": "18+",
+      "episode_count": 46
+    },
+    {
       "ag_id": "tm141589",
       "title": "The Last: Naruto the Movie",
       "year": 2014,
@@ -2474,34 +2502,6 @@
       "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0c5aeee5-58ce-40bc-bb4c-bc6fe26a5dce",
       "maturity_rating": "T",
       "episode_count": 1
-    },
-    {
-      "ag_id": "ts74597",
-      "title": "Ken il guerriero: Le origini del mito",
-      "year": 2006,
-      "matched_crunchyroll_id": null,
-      "external_ids": {
-        "tmdb_id": 68203,
-        "tmdb_type": "tv"
-      },
-      "description_it": "La serie è un prequel di Ken il guerriero e narra le avventure dello zio di Kenshiro, che porta lo stesso nome, nell'Asia della fine degli anni trenta, proprio quando le tensioni mondiali stanno per esplodere dando origine alla seconda guerra mondiale.",
-      "poster_tall": "https://image.tmdb.org/t/p/original/h2FCvbUYCSDry9CYSbwSsQrfz2t.jpg",
-      "poster_wide": "https://image.tmdb.org/t/p/original/4nLAxP3d2KdEN0hDPqu2rra5s6u.jpg",
-      "genres": [
-        "Animazione",
-        "Action & Adventure"
-      ],
-      "rating": 6.7,
-      "audio_locales": [
-        "it-IT"
-      ],
-      "subtitle_locales": [
-        "it-IT"
-      ],
-      "languages_assumed": false,
-      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.08cfd8f7-1eab-4220-8d05-93f12548fb29",
-      "maturity_rating": "18+",
-      "episode_count": 46
     },
     {
       "ag_id": "ts76736",
@@ -3111,35 +3111,6 @@
       "episode_count": 12
     },
     {
-      "ag_id": "ts18944",
-      "title": "Gigi la trottola",
-      "year": 1981,
-      "matched_crunchyroll_id": null,
-      "external_ids": {
-        "tmdb_id": 37468,
-        "tmdb_type": "tv"
-      },
-      "description_it": "Il protagonista della storia è Kappei Sakamoto, un ragazzo dotato di grandi capacità verso qualunque tipo di sport, simpatico, dolce e generoso, ma ha un unico \"difetto\": non raggiunge neanche il metro d'altezza.\n\nKappei non ne fa un problema, anzi, ne approfitta per vedere sotto le gonne delle studentesse, perché, oltre allo sport, la sua passione sono le mutandine bianche. Anche se eccelle in ogni tipo di sport, non gli va di iscriversi a nessun circolo sportivo, ma, per le regole della scuola, il Liceo Seirin, è costretto a scegliere una disciplina.\n\nSceglierà il circolo che sembra essere meno adatto a lui, quello della pallacanestro. Oltre ai componenti della squadra, qui incontrerà Akane, ragazza gentile e sensibile, che farà breccia nel suo cuore. I tentativi di Kappei di conquistare Akane, però, vengono sempre intralciati da uno spasimante insolito, il cane della ragazza, Seiichirō, che sa parlare, ma solamente Kappei riesce a capirlo.\n\nCon l'avanzare del tempo, Kappei si lancia una sfida: decide di sfidare tutti i circoli sportivi e batterli.",
-      "poster_tall": "https://image.tmdb.org/t/p/original/qAco4CrlOpPO68Nqrrr3H2NvPHK.jpg",
-      "poster_wide": "https://image.tmdb.org/t/p/original/r35f8yxPde8jJh7rqcx9TIF2fy9.jpg",
-      "genres": [
-        "Animazione",
-        "Commedia"
-      ],
-      "rating": 6.9,
-      "audio_locales": [
-        "it-IT",
-        "ja-JP"
-      ],
-      "subtitle_locales": [
-        "it-IT"
-      ],
-      "languages_assumed": false,
-      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2abaeee2-cd46-6520-8e29-61fa021da859",
-      "maturity_rating": "T",
-      "episode_count": 65
-    },
-    {
       "ag_id": "tm130037",
       "title": "Holly & Benji: La Grande Sfida Europea",
       "year": 1985,
@@ -3204,6 +3175,35 @@
       "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9063c137-e64a-4785-aa61-d087f82bb1ae",
       "maturity_rating": "T",
       "episode_count": 25
+    },
+    {
+      "ag_id": "ts18944",
+      "title": "Gigi la trottola",
+      "year": 1981,
+      "matched_crunchyroll_id": null,
+      "external_ids": {
+        "tmdb_id": 37468,
+        "tmdb_type": "tv"
+      },
+      "description_it": "Il protagonista della storia è Kappei Sakamoto, un ragazzo dotato di grandi capacità verso qualunque tipo di sport, simpatico, dolce e generoso, ma ha un unico \"difetto\": non raggiunge neanche il metro d'altezza.\n\nKappei non ne fa un problema, anzi, ne approfitta per vedere sotto le gonne delle studentesse, perché, oltre allo sport, la sua passione sono le mutandine bianche. Anche se eccelle in ogni tipo di sport, non gli va di iscriversi a nessun circolo sportivo, ma, per le regole della scuola, il Liceo Seirin, è costretto a scegliere una disciplina.\n\nSceglierà il circolo che sembra essere meno adatto a lui, quello della pallacanestro. Oltre ai componenti della squadra, qui incontrerà Akane, ragazza gentile e sensibile, che farà breccia nel suo cuore. I tentativi di Kappei di conquistare Akane, però, vengono sempre intralciati da uno spasimante insolito, il cane della ragazza, Seiichirō, che sa parlare, ma solamente Kappei riesce a capirlo.\n\nCon l'avanzare del tempo, Kappei si lancia una sfida: decide di sfidare tutti i circoli sportivi e batterli.",
+      "poster_tall": "https://image.tmdb.org/t/p/original/qAco4CrlOpPO68Nqrrr3H2NvPHK.jpg",
+      "poster_wide": "https://image.tmdb.org/t/p/original/r35f8yxPde8jJh7rqcx9TIF2fy9.jpg",
+      "genres": [
+        "Animazione",
+        "Commedia"
+      ],
+      "rating": 6.9,
+      "audio_locales": [
+        "it-IT",
+        "ja-JP"
+      ],
+      "subtitle_locales": [
+        "it-IT"
+      ],
+      "languages_assumed": false,
+      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2abaeee2-cd46-6520-8e29-61fa021da859",
+      "maturity_rating": "T",
+      "episode_count": 65
     },
     {
       "ag_id": "tm193065",
@@ -3689,6 +3689,34 @@
       "episode_count": 1
     },
     {
+      "ag_id": "ts459375",
+      "title": "WataNare - Non esiste che ci mettiamo insieme… oppure sì?",
+      "year": 2025,
+      "matched_crunchyroll_id": null,
+      "external_ids": {
+        "tmdb_id": 277513,
+        "tmdb_type": "tv"
+      },
+      "description_it": "Renako dà una volta alla propria vita una volta entrata al liceo per evitare di isolarsi come durante le medie. Riesce subito a fare amicizia con Mai e il suo gruppetto ma, in seguito a un incidente, Mai si innamora di Renako. Quest'ultima però vuole soltanto essere amiche e rifiuta le avance. Inizia così la convivenza a scuola con un rapporto misto tra amicizia e amore.",
+      "poster_tall": "https://image.tmdb.org/t/p/original/oTZzpIktlKx6fmmsIaUu4usUah1.jpg",
+      "poster_wide": "https://image.tmdb.org/t/p/original/xMn1Fc4Go36WxZTgx4txH1Lkn3B.jpg",
+      "genres": [
+        "Animazione",
+        "Commedia"
+      ],
+      "rating": 8.4,
+      "audio_locales": [
+        "ja-JP"
+      ],
+      "subtitle_locales": [
+        "it-IT"
+      ],
+      "languages_assumed": false,
+      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f1e789a0-6cf3-4934-aef9-2173fcf01b89",
+      "maturity_rating": "14+",
+      "episode_count": 17
+    },
+    {
       "ag_id": "ts432424",
       "title": "Nokotan in cerva di amici",
       "year": 2024,
@@ -3724,34 +3752,6 @@
       "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.21f86435-abfa-4cfd-bc9d-834b99460838",
       "maturity_rating": "16+",
       "episode_count": 12
-    },
-    {
-      "ag_id": "ts459375",
-      "title": "WataNare - Non esiste che ci mettiamo insieme… oppure sì?",
-      "year": 2025,
-      "matched_crunchyroll_id": null,
-      "external_ids": {
-        "tmdb_id": 277513,
-        "tmdb_type": "tv"
-      },
-      "description_it": "Renako dà una volta alla propria vita una volta entrata al liceo per evitare di isolarsi come durante le medie. Riesce subito a fare amicizia con Mai e il suo gruppetto ma, in seguito a un incidente, Mai si innamora di Renako. Quest'ultima però vuole soltanto essere amiche e rifiuta le avance. Inizia così la convivenza a scuola con un rapporto misto tra amicizia e amore.",
-      "poster_tall": "https://image.tmdb.org/t/p/original/oTZzpIktlKx6fmmsIaUu4usUah1.jpg",
-      "poster_wide": "https://image.tmdb.org/t/p/original/xMn1Fc4Go36WxZTgx4txH1Lkn3B.jpg",
-      "genres": [
-        "Animazione",
-        "Commedia"
-      ],
-      "rating": 8.4,
-      "audio_locales": [
-        "ja-JP"
-      ],
-      "subtitle_locales": [
-        "it-IT"
-      ],
-      "languages_assumed": false,
-      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f1e789a0-6cf3-4934-aef9-2173fcf01b89",
-      "maturity_rating": "14+",
-      "episode_count": 17
     },
     {
       "ag_id": "ts374187",
@@ -4498,7 +4498,7 @@
         "Commedia",
         "Sci-Fi & Fantasy"
       ],
-      "rating": 7.067,
+      "rating": 7.1,
       "audio_locales": [
         "ja-JP"
       ],
@@ -5602,7 +5602,7 @@
         "Dramma",
         "Storia"
       ],
-      "rating": 7.5,
+      "rating": 7.483,
       "audio_locales": [
         "it-IT"
       ],
@@ -5670,7 +5670,7 @@
       ],
       "languages_assumed": false,
       "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a9c2481d-8b7a-41e5-bbbd-85fa3c602940",
-      "maturity_rating": "T",
+      "maturity_rating": "16+",
       "episode_count": 7
     },
     {
@@ -6522,34 +6522,6 @@
       "episode_count": 13
     },
     {
-      "ag_id": "ts435424",
-      "title": "Copriti, Makina!",
-      "year": 2025,
-      "matched_crunchyroll_id": null,
-      "external_ids": {
-        "tmdb_id": 254174,
-        "tmdb_type": "tv"
-      },
-      "description_it": "Eita è un liceale introverso con la passione per i mecha che ha una cotta per la ragazza più popolare della scuola, Makina. Quando Eita se la ritrova davanti la porta di casa finisce per agitarsi, e la cosa sembra peggiorare quando Makina le rivela il suo segreto: lei in verità è un \"sexaroid\", un robot progettato per donare piacere, e sta chiedendo al ragazzo di effettuare alcune riparazioni al suo corpo tenendo la massima discrezione. Mentre Makina tenta subito di avvicinarsi fisicamente a lui, Eita prova con difficoltà a trattenersi mentre protegge il segreto della ragazza.",
-      "poster_tall": "https://image.tmdb.org/t/p/original/3fmeu7yHmHHPixSdiFxaKslDW6j.jpg",
-      "poster_wide": "https://image.tmdb.org/t/p/original/1KsdGhjvY85ua79av0Pj0JPiNPp.jpg",
-      "genres": [
-        "Animazione",
-        "Commedia"
-      ],
-      "rating": 5.167,
-      "audio_locales": [
-        "ja-JP"
-      ],
-      "subtitle_locales": [
-        "it-IT"
-      ],
-      "languages_assumed": false,
-      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4b829e13-9824-4afb-bd72-8b1ef507a9aa",
-      "maturity_rating": "18+",
-      "episode_count": 12
-    },
-    {
       "ag_id": "ts18589",
       "title": "Dancouga",
       "year": 1985,
@@ -6722,6 +6694,34 @@
       "episode_count": 42
     },
     {
+      "ag_id": "ts435424",
+      "title": "Copriti, Makina!",
+      "year": 2025,
+      "matched_crunchyroll_id": null,
+      "external_ids": {
+        "tmdb_id": 254174,
+        "tmdb_type": "tv"
+      },
+      "description_it": "Eita è un liceale introverso con la passione per i mecha che ha una cotta per la ragazza più popolare della scuola, Makina. Quando Eita se la ritrova davanti la porta di casa finisce per agitarsi, e la cosa sembra peggiorare quando Makina le rivela il suo segreto: lei in verità è un \"sexaroid\", un robot progettato per donare piacere, e sta chiedendo al ragazzo di effettuare alcune riparazioni al suo corpo tenendo la massima discrezione. Mentre Makina tenta subito di avvicinarsi fisicamente a lui, Eita prova con difficoltà a trattenersi mentre protegge il segreto della ragazza.",
+      "poster_tall": "https://image.tmdb.org/t/p/original/3fmeu7yHmHHPixSdiFxaKslDW6j.jpg",
+      "poster_wide": "https://image.tmdb.org/t/p/original/1KsdGhjvY85ua79av0Pj0JPiNPp.jpg",
+      "genres": [
+        "Animazione",
+        "Commedia"
+      ],
+      "rating": 5.167,
+      "audio_locales": [
+        "ja-JP"
+      ],
+      "subtitle_locales": [
+        "it-IT"
+      ],
+      "languages_assumed": false,
+      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4b829e13-9824-4afb-bd72-8b1ef507a9aa",
+      "maturity_rating": "18+",
+      "episode_count": 12
+    },
+    {
       "ag_id": "ts314720",
       "title": "Sorairo Utility",
       "year": 2025,
@@ -6880,7 +6880,7 @@
         "Animazione",
         "Avventura"
       ],
-      "rating": 6.681,
+      "rating": 6.677,
       "audio_locales": [
         "it-IT",
         "ja-JP"
@@ -7261,7 +7261,7 @@
         "Azione",
         "Avventura"
       ],
-      "rating": 7.491,
+      "rating": 7.492,
       "audio_locales": [
         "it-IT",
         "ja-JP"
@@ -7324,7 +7324,7 @@
         "Commedia",
         "Fantasy"
       ],
-      "rating": 6.88,
+      "rating": 6.881,
       "audio_locales": [
         "it-IT",
         "ja-JP"
@@ -7384,7 +7384,7 @@
         "Commedia",
         "Fantasy"
       ],
-      "rating": 7.0,
+      "rating": 6.973,
       "audio_locales": [
         "it-IT",
         "ja-JP"
@@ -7441,7 +7441,7 @@
         "Animazione",
         "Avventura"
       ],
-      "rating": 6.9,
+      "rating": 6.853,
       "audio_locales": [
         "it-IT",
         "ja-JP"
@@ -7473,7 +7473,7 @@
         "Commedia",
         "Fantasy"
       ],
-      "rating": 7.0,
+      "rating": 7.045,
       "audio_locales": [
         "it-IT",
         "ja-JP"
@@ -7627,7 +7627,7 @@
         "Avventura",
         "Fantasy"
       ],
-      "rating": 7.2,
+      "rating": 7.166,
       "audio_locales": [
         "it-IT",
         "ja-JP"
@@ -7798,7 +7798,7 @@
         "Animazione",
         "Avventura"
       ],
-      "rating": 6.7,
+      "rating": 6.673,
       "audio_locales": [
         "it-IT",
         "ja-JP"
@@ -7809,36 +7809,6 @@
       "languages_assumed": false,
       "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ada1bda5-a487-4fb2-b7e6-a83557197b43",
       "maturity_rating": "13+",
-      "episode_count": 1
-    },
-    {
-      "ag_id": "tm55292",
-      "title": "Capricciosa Orange Road: Il film - Vorrei tornare a quel giorno",
-      "year": 1988,
-      "matched_crunchyroll_id": null,
-      "external_ids": {
-        "tmdb_id": 186383,
-        "tmdb_type": "movie"
-      },
-      "description_it": "Dopo che Madoka ha scoperto che Kyōsuke è stato il suo primo amore, i due sono arrivati alla fine delle scuole superiori e si preparano alle prove d'ammissione per entrare all'Università. Dopo anni di esitazioni e titubanze, Kyōsuke Kasuga decide finalmente di fare una scelta fra le due ragazze che provano sentimenti per lui, ovvero la seducente Madoka Ayukawa e la sua migliore amica la piccola Hikaru Hiyama, con cui teoricamente è già fidanzato. Ciò nonostante Kyōsuke decide di farsi coraggio, rompere con Hikaru e dichiararsi a Madoka, con cui finalmente si fidanza. Tuttavia Hikaru non prenderà bene la decisione e non si rassegnerà alla decisione di Kyōsuke, che dovrà mostrarsi più duro di quanto abbia mai fatto in vita sua. Alla fine Hikaru riuscirà a trovare nella recitazione nei musical la ragione per andare avanti.",
-      "poster_tall": "https://image.tmdb.org/t/p/original/pSHL4c0LRnRDTby1yRaqxzPaVMd.jpg",
-      "poster_wide": "https://image.tmdb.org/t/p/original/9V6jezUZtg6phUKq4Jhz46rrPAg.jpg",
-      "genres": [
-        "Romance",
-        "Animazione",
-        "Dramma",
-        "Commedia"
-      ],
-      "rating": 6.9,
-      "audio_locales": [
-        "it-IT"
-      ],
-      "subtitle_locales": [
-        "it-IT"
-      ],
-      "languages_assumed": false,
-      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.28c00a55-ac0e-4d17-aaeb-4520193f1d6e",
-      "maturity_rating": "T",
       "episode_count": 1
     },
     {
@@ -7890,7 +7860,7 @@
         "Fantascienza",
         "Fantasy"
       ],
-      "rating": 6.891,
+      "rating": 6.886,
       "audio_locales": [
         "it-IT",
         "ja-JP"
@@ -8012,7 +7982,7 @@
         "Avventura",
         "televisione film"
       ],
-      "rating": 6.5,
+      "rating": 6.538,
       "audio_locales": [
         "it-IT",
         "ja-JP"
@@ -8137,7 +8107,7 @@
         "Avventura",
         "Commedia"
       ],
-      "rating": 6.875,
+      "rating": 6.88,
       "audio_locales": [
         "it-IT",
         "ja-JP"
@@ -8268,6 +8238,36 @@
       "languages_assumed": false,
       "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e078eaae-0a37-483c-b80a-b8c2666a39ad",
       "maturity_rating": "16+",
+      "episode_count": 1
+    },
+    {
+      "ag_id": "tm55292",
+      "title": "Capricciosa Orange Road: Il film - Vorrei tornare a quel giorno",
+      "year": 1988,
+      "matched_crunchyroll_id": null,
+      "external_ids": {
+        "tmdb_id": 186383,
+        "tmdb_type": "movie"
+      },
+      "description_it": "Dopo che Madoka ha scoperto che Kyōsuke è stato il suo primo amore, i due sono arrivati alla fine delle scuole superiori e si preparano alle prove d'ammissione per entrare all'Università. Dopo anni di esitazioni e titubanze, Kyōsuke Kasuga decide finalmente di fare una scelta fra le due ragazze che provano sentimenti per lui, ovvero la seducente Madoka Ayukawa e la sua migliore amica la piccola Hikaru Hiyama, con cui teoricamente è già fidanzato. Ciò nonostante Kyōsuke decide di farsi coraggio, rompere con Hikaru e dichiararsi a Madoka, con cui finalmente si fidanza. Tuttavia Hikaru non prenderà bene la decisione e non si rassegnerà alla decisione di Kyōsuke, che dovrà mostrarsi più duro di quanto abbia mai fatto in vita sua. Alla fine Hikaru riuscirà a trovare nella recitazione nei musical la ragione per andare avanti.",
+      "poster_tall": "https://image.tmdb.org/t/p/original/pSHL4c0LRnRDTby1yRaqxzPaVMd.jpg",
+      "poster_wide": "https://image.tmdb.org/t/p/original/9V6jezUZtg6phUKq4Jhz46rrPAg.jpg",
+      "genres": [
+        "Romance",
+        "Animazione",
+        "Dramma",
+        "Commedia"
+      ],
+      "rating": 6.9,
+      "audio_locales": [
+        "it-IT"
+      ],
+      "subtitle_locales": [
+        "it-IT"
+      ],
+      "languages_assumed": false,
+      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.28c00a55-ac0e-4d17-aaeb-4520193f1d6e",
+      "maturity_rating": "T",
       "episode_count": 1
     },
     {
@@ -8412,7 +8412,7 @@
         "Avventura",
         "televisione film"
       ],
-      "rating": 6.0,
+      "rating": 6.063,
       "audio_locales": [
         "it-IT",
         "ja-JP"
