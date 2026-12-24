@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T13:15:42Z",
+  "generated_at": "2026-12-24T22:29:54Z",
   "titles": [
     {
       "ag_id": "ts517188",
@@ -106,32 +106,49 @@
       "episode_count": 1
     },
     {
-      "ag_id": "ts44897",
-      "title": "Lady Oscar",
-      "year": 1979,
+      "ag_id": "ts432739",
+      "title": "Tougen Anki",
+      "year": 2025,
       "matched_crunchyroll_id": null,
       "external_ids": {
-        "tmdb_id": 32676,
+        "tmdb_id": 253811,
         "tmdb_type": "tv"
       },
-      "description_it": "La serie è ambientata in Francia, negli ultimi anni dell'Ancien Régime, e racconta in maniera dettagliata la vita nella corte di Versailles e gli anni della rivoluzione del 1789.",
-      "poster_tall": "https://image.tmdb.org/t/p/original/298vDDqeAcWhnYB6YRBFMRw1aJN.jpg",
-      "poster_wide": "https://image.tmdb.org/t/p/original/v73PtemCeebGae3ebvds3VCrHhc.jpg",
+      "description_it": "Le linee di sangue di \"Oni\" e \"Momotaro\" sono state tramandate tra alcuni umani per generazioni. Molto tempo fa, gli Oni, consapevoli della loro ferocia, vivevano in isolamento. Tuttavia, la loro pace fu infranta da un'invasione guidata da Momotaro. Nel corso di migliaia di anni, queste due fazioni formarono rispettivamente la \"Momotaro Agency\" e la \"Oni Agency\", e da allora sono rimaste bloccate in conflitto. Il protagonista, Shiki Ichinose, apprende improvvisamente della sua discendenza Oni in seguito a un attacco inaspettato di Momotaro. Questa rivelazione mette Shiki sulla strada per scoprire il destino che giace nel suo sangue: un incontro con l'Oni che dimora in lui. Una nuova generazione di eroismo oscuro inizia qui in questa storia di demoni!",
+      "poster_tall": "https://image.tmdb.org/t/p/original/gphVuQrPLw5EaHr7xyutiYUHSU8.jpg",
+      "poster_wide": "https://image.tmdb.org/t/p/original/k7h9p81H6X6TGV70TgOp4TmjXco.jpg",
       "genres": [
         "Animazione",
-        "Dramma"
+        "Mistero",
+        "Action & Adventure"
       ],
-      "rating": 8.3,
+      "rating": 7.688,
       "audio_locales": [
-        "it-IT"
+        "en-US",
+        "es",
+        "it-IT",
+        "ja-JP",
+        "pt"
       ],
       "subtitle_locales": [
-        "it-IT"
+        "ar",
+        "de",
+        "en-US",
+        "es",
+        "fr",
+        "id",
+        "it-IT",
+        "ko",
+        "ms",
+        "pt",
+        "ru",
+        "th",
+        "vi"
       ],
       "languages_assumed": false,
-      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8251264b-11c2-44f6-8590-ce33c4591afd",
-      "maturity_rating": "14+",
-      "episode_count": 40
+      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7615134a-e25b-418c-b819-076215c15863",
+      "maturity_rating": "18+",
+      "episode_count": 48
     },
     {
       "ag_id": "ts407747",
@@ -243,49 +260,32 @@
       "episode_count": 220
     },
     {
-      "ag_id": "ts432739",
-      "title": "Tougen Anki",
-      "year": 2025,
+      "ag_id": "ts44897",
+      "title": "Lady Oscar",
+      "year": 1979,
       "matched_crunchyroll_id": null,
       "external_ids": {
-        "tmdb_id": 253811,
+        "tmdb_id": 32676,
         "tmdb_type": "tv"
       },
-      "description_it": "Le linee di sangue di \"Oni\" e \"Momotaro\" sono state tramandate tra alcuni umani per generazioni. Molto tempo fa, gli Oni, consapevoli della loro ferocia, vivevano in isolamento. Tuttavia, la loro pace fu infranta da un'invasione guidata da Momotaro. Nel corso di migliaia di anni, queste due fazioni formarono rispettivamente la \"Momotaro Agency\" e la \"Oni Agency\", e da allora sono rimaste bloccate in conflitto. Il protagonista, Shiki Ichinose, apprende improvvisamente della sua discendenza Oni in seguito a un attacco inaspettato di Momotaro. Questa rivelazione mette Shiki sulla strada per scoprire il destino che giace nel suo sangue: un incontro con l'Oni che dimora in lui. Una nuova generazione di eroismo oscuro inizia qui in questa storia di demoni!",
-      "poster_tall": "https://image.tmdb.org/t/p/original/gphVuQrPLw5EaHr7xyutiYUHSU8.jpg",
-      "poster_wide": "https://image.tmdb.org/t/p/original/k7h9p81H6X6TGV70TgOp4TmjXco.jpg",
+      "description_it": "La serie è ambientata in Francia, negli ultimi anni dell'Ancien Régime, e racconta in maniera dettagliata la vita nella corte di Versailles e gli anni della rivoluzione del 1789.",
+      "poster_tall": "https://image.tmdb.org/t/p/original/298vDDqeAcWhnYB6YRBFMRw1aJN.jpg",
+      "poster_wide": "https://image.tmdb.org/t/p/original/v73PtemCeebGae3ebvds3VCrHhc.jpg",
       "genres": [
         "Animazione",
-        "Mistero",
-        "Action & Adventure"
+        "Dramma"
       ],
-      "rating": 7.7,
+      "rating": 8.3,
       "audio_locales": [
-        "en-US",
-        "es",
-        "it-IT",
-        "ja-JP",
-        "pt"
+        "it-IT"
       ],
       "subtitle_locales": [
-        "ar",
-        "de",
-        "en-US",
-        "es",
-        "fr",
-        "id",
-        "it-IT",
-        "ko",
-        "ms",
-        "pt",
-        "ru",
-        "th",
-        "vi"
+        "it-IT"
       ],
       "languages_assumed": false,
-      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7615134a-e25b-418c-b819-076215c15863",
-      "maturity_rating": "18+",
-      "episode_count": 48
+      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8251264b-11c2-44f6-8590-ce33c4591afd",
+      "maturity_rating": "14+",
+      "episode_count": 40
     },
     {
       "ag_id": "ts21984",
@@ -354,7 +354,7 @@
         "Sci-Fi & Fantasy",
         "Dramma"
       ],
-      "rating": 7.993,
+      "rating": 8.0,
       "audio_locales": [
         "ja-JP"
       ],
@@ -442,7 +442,7 @@
         "Animazione",
         "Commedia"
       ],
-      "rating": 8.9,
+      "rating": 8.706,
       "audio_locales": [
         "ja-JP"
       ],
@@ -720,7 +720,7 @@
         "Sci-Fi & Fantasy",
         "Action & Adventure"
       ],
-      "rating": 8.409,
+      "rating": 8.4,
       "audio_locales": [
         "it-IT",
         "ja-JP"
@@ -750,7 +750,7 @@
         "Action & Adventure",
         "Sci-Fi & Fantasy"
       ],
-      "rating": 8.071,
+      "rating": 8.1,
       "audio_locales": [
         "it-IT"
       ],
@@ -790,6 +790,35 @@
       "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2b69b9e6-cae2-44ac-9482-dc1a30910d66",
       "maturity_rating": "14+",
       "episode_count": 26
+    },
+    {
+      "ag_id": "ts360995",
+      "title": "Boku no kokoro no yabai yatsu",
+      "year": 2023,
+      "matched_crunchyroll_id": null,
+      "external_ids": {
+        "tmdb_id": 207250,
+        "tmdb_type": "tv"
+      },
+      "description_it": "Kyotaro Ichikawa sembra uno studente come tanti, ma nell'animo cova impulsi brutali che si insinuano nei suoi pensieri. Il principale oggetto dei suoi istinti è la compagna di classe Anna Yamada, tra le ragazze più belle e popolari della scuola. Quando la conoscerà davvero, però, Kyotaro si scoprirà a provare nuove sensazioni finora ignote.",
+      "poster_tall": "https://image.tmdb.org/t/p/original/hkzRP40C6yhBxZ63Z7pBHNhqdAs.jpg",
+      "poster_wide": "https://image.tmdb.org/t/p/original/31VJnwcy3VOhoqETJEFIO58ZVfF.jpg",
+      "genres": [
+        "Animazione",
+        "Commedia"
+      ],
+      "rating": 8.605,
+      "audio_locales": [
+        "it-IT",
+        "ja-JP"
+      ],
+      "subtitle_locales": [
+        "it-IT"
+      ],
+      "languages_assumed": false,
+      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d6ca13dd-2ac2-42ff-a30f-2ba16badbb1e",
+      "maturity_rating": "14+",
+      "episode_count": 25
     },
     {
       "ag_id": "ts25996",
@@ -867,7 +896,7 @@
         "Animazione",
         "Dramma"
       ],
-      "rating": 8.274,
+      "rating": 8.277,
       "audio_locales": [
         "de",
         "en-US",
@@ -1010,7 +1039,7 @@
         "Action & Adventure",
         "Sci-Fi & Fantasy"
       ],
-      "rating": 8.468,
+      "rating": 8.5,
       "audio_locales": [
         "it-IT"
       ],
@@ -1097,7 +1126,7 @@
         "Animazione",
         "Action & Adventure"
       ],
-      "rating": 7.9,
+      "rating": 7.891,
       "audio_locales": [
         "ja-JP"
       ],
@@ -1163,7 +1192,7 @@
         "Animazione",
         "Sci-Fi & Fantasy"
       ],
-      "rating": 7.467,
+      "rating": 7.5,
       "audio_locales": [
         "ja-JP"
       ],
@@ -1172,35 +1201,6 @@
       ],
       "languages_assumed": false,
       "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2e8a4af7-ef71-44e5-9fbe-12a9ce29016e",
-      "maturity_rating": "14+",
-      "episode_count": 25
-    },
-    {
-      "ag_id": "ts360995",
-      "title": "Boku no kokoro no yabai yatsu",
-      "year": 2023,
-      "matched_crunchyroll_id": null,
-      "external_ids": {
-        "tmdb_id": 207250,
-        "tmdb_type": "tv"
-      },
-      "description_it": "Kyotaro Ichikawa sembra uno studente come tanti, ma nell'animo cova impulsi brutali che si insinuano nei suoi pensieri. Il principale oggetto dei suoi istinti è la compagna di classe Anna Yamada, tra le ragazze più belle e popolari della scuola. Quando la conoscerà davvero, però, Kyotaro si scoprirà a provare nuove sensazioni finora ignote.",
-      "poster_tall": "https://image.tmdb.org/t/p/original/hkzRP40C6yhBxZ63Z7pBHNhqdAs.jpg",
-      "poster_wide": "https://image.tmdb.org/t/p/original/31VJnwcy3VOhoqETJEFIO58ZVfF.jpg",
-      "genres": [
-        "Animazione",
-        "Commedia"
-      ],
-      "rating": 8.608,
-      "audio_locales": [
-        "it-IT",
-        "ja-JP"
-      ],
-      "subtitle_locales": [
-        "it-IT"
-      ],
-      "languages_assumed": false,
-      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d6ca13dd-2ac2-42ff-a30f-2ba16badbb1e",
       "maturity_rating": "14+",
       "episode_count": 25
     },
@@ -1310,7 +1310,7 @@
         "Commedia",
         "Crime"
       ],
-      "rating": 7.514,
+      "rating": 7.518,
       "audio_locales": [
         "it-IT"
       ],
@@ -1647,7 +1647,7 @@
         "Commedia",
         "Azione"
       ],
-      "rating": 7.0,
+      "rating": 7.067,
       "audio_locales": [
         "ja-JP"
       ],
@@ -1676,7 +1676,7 @@
         "Action & Adventure",
         "Sci-Fi & Fantasy"
       ],
-      "rating": 7.541,
+      "rating": 7.526,
       "audio_locales": [
         "ja-JP"
       ],
@@ -1687,6 +1687,35 @@
       "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5fafa74c-07f0-42a5-ae65-2e8ce0ff29d6",
       "maturity_rating": "14+",
       "episode_count": 25
+    },
+    {
+      "ag_id": "ts29076",
+      "title": "Tutor Hitman Reborn!",
+      "year": 2006,
+      "matched_crunchyroll_id": null,
+      "external_ids": {
+        "tmdb_id": 45857,
+        "tmdb_type": "tv"
+      },
+      "description_it": "Tsunayoshi Sawada è un ragazzino come tanti, anzi, un po' più imbranato degli altri: è una schiappa nello sport, ha un basso profilo scolastico e non ha successo con le ragazze. La sua vita è però destinata a cambiare a causa dell'improvvisa comparsa di un buffo personaggio, Reborn, che lo indica come decimo boss del clan Vongola, una famiglia italiana molto potente e rispettata.",
+      "poster_tall": "https://image.tmdb.org/t/p/original/6x7mx9f3ufHCC3pNgMoMnzVo3jw.jpg",
+      "poster_wide": "https://image.tmdb.org/t/p/original/3wztM15Bq7TX3Kc8IzApqsOQQjK.jpg",
+      "genres": [
+        "Animazione",
+        "Commedia",
+        "Action & Adventure"
+      ],
+      "rating": 8.153,
+      "audio_locales": [
+        "it-IT"
+      ],
+      "subtitle_locales": [
+        "it-IT"
+      ],
+      "languages_assumed": false,
+      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.947196bd-0edd-4349-9b20-409ded22de97",
+      "maturity_rating": "14+",
+      "episode_count": 203
     },
     {
       "ag_id": "tm121121",
@@ -1717,35 +1746,6 @@
       "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.5db1954b-c1db-4926-8023-78f4df52557a",
       "maturity_rating": "10+",
       "episode_count": 1
-    },
-    {
-      "ag_id": "ts29076",
-      "title": "Tutor Hitman Reborn!",
-      "year": 2006,
-      "matched_crunchyroll_id": null,
-      "external_ids": {
-        "tmdb_id": 45857,
-        "tmdb_type": "tv"
-      },
-      "description_it": "Tsunayoshi Sawada è un ragazzino come tanti, anzi, un po' più imbranato degli altri: è una schiappa nello sport, ha un basso profilo scolastico e non ha successo con le ragazze. La sua vita è però destinata a cambiare a causa dell'improvvisa comparsa di un buffo personaggio, Reborn, che lo indica come decimo boss del clan Vongola, una famiglia italiana molto potente e rispettata.",
-      "poster_tall": "https://image.tmdb.org/t/p/original/6x7mx9f3ufHCC3pNgMoMnzVo3jw.jpg",
-      "poster_wide": "https://image.tmdb.org/t/p/original/3wztM15Bq7TX3Kc8IzApqsOQQjK.jpg",
-      "genres": [
-        "Animazione",
-        "Commedia",
-        "Action & Adventure"
-      ],
-      "rating": 8.153,
-      "audio_locales": [
-        "it-IT"
-      ],
-      "subtitle_locales": [
-        "it-IT"
-      ],
-      "languages_assumed": false,
-      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.947196bd-0edd-4349-9b20-409ded22de97",
-      "maturity_rating": "14+",
-      "episode_count": 203
     },
     {
       "ag_id": "ts28081",
@@ -1874,7 +1874,7 @@
         "Animazione",
         "Commedia"
       ],
-      "rating": 8.5,
+      "rating": 8.455,
       "audio_locales": [
         "ja-JP"
       ],
@@ -2119,34 +2119,6 @@
       "episode_count": 24
     },
     {
-      "ag_id": "ts42498",
-      "title": "Judo Boy - Kurenai Sanshiro",
-      "year": 1969,
-      "matched_crunchyroll_id": null,
-      "external_ids": {
-        "tmdb_id": 43903,
-        "tmdb_type": "tv"
-      },
-      "description_it": "Sanshiro Kurenai è un ragazzo il cui padre, ammirato maestro di judo e fondatore della scuola nella quale anch'egli è stato allievo, viene un giorno ucciso durante un duello (o un agguato a sorpresa) da un nemico più esperto. Al suo arrivo il ragazzo trova il padre gravemente ferito, ormai senza più alcuna speranza di poter sopravvivere. Unico indizio che egli trova sul luogo del delitto è un occhio di vetro vicino al corpo del padre: ciò dimostrerebbe che l'assassino era un uomo con un occhio solo. Così, dopo aver superato un primo momento d'angoscia e sconforto, si mette in viaggio alla ricerca \"dell'uomo con un occhio solo\"",
-      "poster_tall": "https://image.tmdb.org/t/p/original/A7v8jVW1RyKkHne1vyrFaJbBXZw.jpg",
-      "poster_wide": "https://image.tmdb.org/t/p/original/yOOzvgiUDzsEIjfHqslsrnfQz6X.jpg",
-      "genres": [
-        "Animazione",
-        "Action & Adventure"
-      ],
-      "rating": 8.111,
-      "audio_locales": [
-        "it-IT"
-      ],
-      "subtitle_locales": [
-        "it-IT"
-      ],
-      "languages_assumed": false,
-      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.96bae98d-8f70-856d-b900-c73626f9c927",
-      "maturity_rating": "T",
-      "episode_count": 26
-    },
-    {
       "ag_id": "ts485272",
       "title": "Yugure al crepuscolo della perpetuità",
       "year": 2025,
@@ -2162,7 +2134,7 @@
         "Animazione",
         "Sci-Fi & Fantasy"
       ],
-      "rating": 7.3,
+      "rating": 7.359,
       "audio_locales": [
         "ja-JP"
       ],
@@ -2202,6 +2174,34 @@
       "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.28fc1af7-30b3-4789-bf24-b58e6a177744",
       "maturity_rating": "T",
       "episode_count": 104
+    },
+    {
+      "ag_id": "ts42498",
+      "title": "Judo Boy - Kurenai Sanshiro",
+      "year": 1969,
+      "matched_crunchyroll_id": null,
+      "external_ids": {
+        "tmdb_id": 43903,
+        "tmdb_type": "tv"
+      },
+      "description_it": "Sanshiro Kurenai è un ragazzo il cui padre, ammirato maestro di judo e fondatore della scuola nella quale anch'egli è stato allievo, viene un giorno ucciso durante un duello (o un agguato a sorpresa) da un nemico più esperto. Al suo arrivo il ragazzo trova il padre gravemente ferito, ormai senza più alcuna speranza di poter sopravvivere. Unico indizio che egli trova sul luogo del delitto è un occhio di vetro vicino al corpo del padre: ciò dimostrerebbe che l'assassino era un uomo con un occhio solo. Così, dopo aver superato un primo momento d'angoscia e sconforto, si mette in viaggio alla ricerca \"dell'uomo con un occhio solo\"",
+      "poster_tall": "https://image.tmdb.org/t/p/original/A7v8jVW1RyKkHne1vyrFaJbBXZw.jpg",
+      "poster_wide": "https://image.tmdb.org/t/p/original/yOOzvgiUDzsEIjfHqslsrnfQz6X.jpg",
+      "genres": [
+        "Animazione",
+        "Action & Adventure"
+      ],
+      "rating": 8.111,
+      "audio_locales": [
+        "it-IT"
+      ],
+      "subtitle_locales": [
+        "it-IT"
+      ],
+      "languages_assumed": false,
+      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.96bae98d-8f70-856d-b900-c73626f9c927",
+      "maturity_rating": "T",
+      "episode_count": 26
     },
     {
       "ag_id": "ts448353",
@@ -2338,7 +2338,7 @@
         "Sci-Fi & Fantasy",
         "Kids"
       ],
-      "rating": 7.545,
+      "rating": 7.5,
       "audio_locales": [
         "en-US",
         "ja-JP"
@@ -2402,7 +2402,7 @@
         "Animazione",
         "Sci-Fi & Fantasy"
       ],
-      "rating": 7.979,
+      "rating": 8.0,
       "audio_locales": [
         "ja-JP"
       ],
@@ -3078,7 +3078,7 @@
         "Dramma",
         "Famiglia"
       ],
-      "rating": 7.795,
+      "rating": 7.8,
       "audio_locales": [
         "en-US",
         "es",
@@ -3400,7 +3400,7 @@
         "Commedia",
         "Sci-Fi & Fantasy"
       ],
-      "rating": 7.421,
+      "rating": 7.4,
       "audio_locales": [
         "de",
         "en-US",
@@ -3702,7 +3702,7 @@
         "Commedia",
         "Sci-Fi & Fantasy"
       ],
-      "rating": 6.368,
+      "rating": 6.362,
       "audio_locales": [
         "ja-JP"
       ],
@@ -3730,7 +3730,7 @@
         "Animazione",
         "Dramma"
       ],
-      "rating": 6.6,
+      "rating": 6.429,
       "audio_locales": [
         "ja-JP"
       ],
@@ -3790,7 +3790,7 @@
         "Animazione",
         "Commedia"
       ],
-      "rating": 8.4,
+      "rating": 8.337,
       "audio_locales": [
         "ja-JP"
       ],
@@ -4003,7 +4003,7 @@
         "Action & Adventure",
         "Sci-Fi & Fantasy"
       ],
-      "rating": 7.038,
+      "rating": 7.022,
       "audio_locales": [
         "ja-JP"
       ],
@@ -4147,7 +4147,7 @@
         "Dramma",
         "Mistero"
       ],
-      "rating": 7.4,
+      "rating": 7.378,
       "audio_locales": [
         "ja-JP"
       ],
@@ -4238,7 +4238,7 @@
         "Commedia",
         "Fantasy"
       ],
-      "rating": 7.458,
+      "rating": 7.457,
       "audio_locales": [
         "it-IT",
         "ja-JP"
@@ -4704,7 +4704,7 @@
         "Commedia",
         "Sci-Fi & Fantasy"
       ],
-      "rating": 7.1,
+      "rating": 7.032,
       "audio_locales": [
         "ja-JP"
       ],
@@ -4760,7 +4760,7 @@
         "Animazione",
         "Action & Adventure"
       ],
-      "rating": 6.7,
+      "rating": 6.64,
       "audio_locales": [
         "it-IT"
       ],
@@ -5514,7 +5514,7 @@
         "Commedia",
         "Action & Adventure"
       ],
-      "rating": 5.3,
+      "rating": 5.364,
       "audio_locales": [
         "ja-JP"
       ],
@@ -5601,7 +5601,7 @@
         "Animazione",
         "Commedia"
       ],
-      "rating": 5.513,
+      "rating": 5.475,
       "audio_locales": [
         "ja-JP"
       ],
@@ -5778,7 +5778,7 @@
         "Action & Adventure",
         "Sci-Fi & Fantasy"
       ],
-      "rating": 9.1,
+      "rating": 8.375,
       "audio_locales": [
         "it-IT"
       ],
@@ -5893,7 +5893,7 @@
         "Azione",
         "Fantasy"
       ],
-      "rating": 7.407,
+      "rating": 7.406,
       "audio_locales": [
         "it-IT",
         "ja-JP"
