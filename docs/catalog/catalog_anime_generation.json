@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T12:41:33Z",
+  "generated_at": "2026-12-27T21:53:38Z",
   "titles": [
     {
       "ag_id": "ts517188",
@@ -104,6 +104,51 @@
       "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c0ba325e-593a-4baa-ac3c-546ed6e23a5e",
       "maturity_rating": "14+",
       "episode_count": 1
+    },
+    {
+      "ag_id": "ts432739",
+      "title": "Tougen Anki",
+      "year": 2025,
+      "matched_crunchyroll_id": null,
+      "external_ids": {
+        "tmdb_id": 253811,
+        "tmdb_type": "tv"
+      },
+      "description_it": "Le linee di sangue di \"Oni\" e \"Momotaro\" sono state tramandate tra alcuni umani per generazioni. Molto tempo fa, gli Oni, consapevoli della loro ferocia, vivevano in isolamento. Tuttavia, la loro pace fu infranta da un'invasione guidata da Momotaro. Nel corso di migliaia di anni, queste due fazioni formarono rispettivamente la \"Momotaro Agency\" e la \"Oni Agency\", e da allora sono rimaste bloccate in conflitto. Il protagonista, Shiki Ichinose, apprende improvvisamente della sua discendenza Oni in seguito a un attacco inaspettato di Momotaro. Questa rivelazione mette Shiki sulla strada per scoprire il destino che giace nel suo sangue: un incontro con l'Oni che dimora in lui. Una nuova generazione di eroismo oscuro inizia qui in questa storia di demoni!",
+      "poster_tall": "https://image.tmdb.org/t/p/original/gphVuQrPLw5EaHr7xyutiYUHSU8.jpg",
+      "poster_wide": "https://image.tmdb.org/t/p/original/k7h9p81H6X6TGV70TgOp4TmjXco.jpg",
+      "genres": [
+        "Animazione",
+        "Mistero",
+        "Action & Adventure"
+      ],
+      "rating": 7.683,
+      "audio_locales": [
+        "en-US",
+        "es",
+        "it-IT",
+        "ja-JP",
+        "pt"
+      ],
+      "subtitle_locales": [
+        "ar",
+        "de",
+        "en-US",
+        "es",
+        "fr",
+        "id",
+        "it-IT",
+        "ko",
+        "ms",
+        "pt",
+        "ru",
+        "th",
+        "vi"
+      ],
+      "languages_assumed": false,
+      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7615134a-e25b-418c-b819-076215c15863",
+      "maturity_rating": "18+",
+      "episode_count": 48
     },
     {
       "ag_id": "ts20305",
@@ -243,51 +288,6 @@
       "episode_count": 40
     },
     {
-      "ag_id": "ts432739",
-      "title": "Tougen Anki",
-      "year": 2025,
-      "matched_crunchyroll_id": null,
-      "external_ids": {
-        "tmdb_id": 253811,
-        "tmdb_type": "tv"
-      },
-      "description_it": "Le linee di sangue di \"Oni\" e \"Momotaro\" sono state tramandate tra alcuni umani per generazioni. Molto tempo fa, gli Oni, consapevoli della loro ferocia, vivevano in isolamento. Tuttavia, la loro pace fu infranta da un'invasione guidata da Momotaro. Nel corso di migliaia di anni, queste due fazioni formarono rispettivamente la \"Momotaro Agency\" e la \"Oni Agency\", e da allora sono rimaste bloccate in conflitto. Il protagonista, Shiki Ichinose, apprende improvvisamente della sua discendenza Oni in seguito a un attacco inaspettato di Momotaro. Questa rivelazione mette Shiki sulla strada per scoprire il destino che giace nel suo sangue: un incontro con l'Oni che dimora in lui. Una nuova generazione di eroismo oscuro inizia qui in questa storia di demoni!",
-      "poster_tall": "https://image.tmdb.org/t/p/original/gphVuQrPLw5EaHr7xyutiYUHSU8.jpg",
-      "poster_wide": "https://image.tmdb.org/t/p/original/k7h9p81H6X6TGV70TgOp4TmjXco.jpg",
-      "genres": [
-        "Animazione",
-        "Mistero",
-        "Action & Adventure"
-      ],
-      "rating": 7.683,
-      "audio_locales": [
-        "en-US",
-        "es",
-        "it-IT",
-        "ja-JP",
-        "pt"
-      ],
-      "subtitle_locales": [
-        "ar",
-        "de",
-        "en-US",
-        "es",
-        "fr",
-        "id",
-        "it-IT",
-        "ko",
-        "ms",
-        "pt",
-        "ru",
-        "th",
-        "vi"
-      ],
-      "languages_assumed": false,
-      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7615134a-e25b-418c-b819-076215c15863",
-      "maturity_rating": "18+",
-      "episode_count": 48
-    },
-    {
       "ag_id": "ts413191",
       "title": "Dan Da Dan",
       "year": 2024,
@@ -305,7 +305,7 @@
         "Commedia",
         "Sci-Fi & Fantasy"
       ],
-      "rating": 8.51,
+      "rating": 8.509,
       "audio_locales": [
         "it-IT",
         "ja-JP"
@@ -384,7 +384,7 @@
         "Sci-Fi & Fantasy",
         "Animazione"
       ],
-      "rating": 8.504,
+      "rating": 8.502,
       "audio_locales": [
         "it-IT"
       ],
@@ -442,7 +442,7 @@
         "Sci-Fi & Fantasy",
         "Dramma"
       ],
-      "rating": 8.0,
+      "rating": 7.982,
       "audio_locales": [
         "ja-JP"
       ],
@@ -836,7 +836,7 @@
         "Animazione",
         "Dramma"
       ],
-      "rating": 8.277,
+      "rating": 8.3,
       "audio_locales": [
         "de",
         "en-US",
@@ -1310,7 +1310,7 @@
         "Commedia",
         "Crime"
       ],
-      "rating": 7.5,
+      "rating": 7.518,
       "audio_locales": [
         "it-IT"
       ],
@@ -2460,7 +2460,7 @@
         "Animazione",
         "Commedia"
       ],
-      "rating": 6.2,
+      "rating": 6.167,
       "audio_locales": [
         "ja-JP"
       ],
@@ -2637,7 +2637,7 @@
         "Azione",
         "Fantascienza"
       ],
-      "rating": 6.7,
+      "rating": 6.754,
       "audio_locales": [
         "it-IT"
       ],
@@ -2989,7 +2989,7 @@
         "Fantasy",
         "Avventura"
       ],
-      "rating": 7.235,
+      "rating": 7.221,
       "audio_locales": [
         "it-IT",
         "ja-JP"
@@ -3137,36 +3137,6 @@
       "episode_count": 24
     },
     {
-      "ag_id": "tm128010",
-      "title": "Lupin III - Il tesoro degli zar",
-      "year": 1992,
-      "matched_crunchyroll_id": null,
-      "external_ids": {
-        "tmdb_id": 80857,
-        "tmdb_type": "movie"
-      },
-      "description_it": "Lupin e Jigen sono a New York, nella biblioteca civica; cercano informazioni sulla famiglia dello Zar Nicola II di Russia: secondo la storia nel 1916, la Russia possedeva il 20% della riserva mondiale d'oro con le sue 1.240 tonnellate ma nonostante tutto la popolazione era povera ed affamata. Dopo la morte di Rasputin, con il conseguente inizio della rivoluzione russa, la famiglia Romanov venne catturata e giustiziata ad Aketisburg verso il 1917-18. Lupin scopre invece che la famiglia venne salvata dall'esecuzione dal capo della sicurezza Jurovskij. Come ringraziamento, gli vennero regalate 500 tonnellate d'oro, con la missione di portare l'allora piccola Anastasia in America...",
-      "poster_tall": "https://image.tmdb.org/t/p/original/vqFlCGTRR4R3TN1yqaXkAFcGz8v.jpg",
-      "poster_wide": "https://image.tmdb.org/t/p/original/aqFvkH71z0lRlZfmNR5s80PGOWS.jpg",
-      "genres": [
-        "Azione",
-        "Animazione",
-        "Commedia",
-        "Crime"
-      ],
-      "rating": 6.2,
-      "audio_locales": [
-        "it-IT"
-      ],
-      "subtitle_locales": [
-        "it-IT"
-      ],
-      "languages_assumed": false,
-      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2ebb7da9-157a-1e82-71ff-7a519628359c",
-      "maturity_rating": "T",
-      "episode_count": 1
-    },
-    {
       "ag_id": "tm5128",
       "title": "Lupin III - Ruba il dizionario di Napoleone!",
       "year": 1991,
@@ -3194,6 +3164,36 @@
       ],
       "languages_assumed": false,
       "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7ebb7d9f-7c4c-a206-d535-533fc43824d9",
+      "maturity_rating": "T",
+      "episode_count": 1
+    },
+    {
+      "ag_id": "tm128010",
+      "title": "Lupin III - Il tesoro degli zar",
+      "year": 1992,
+      "matched_crunchyroll_id": null,
+      "external_ids": {
+        "tmdb_id": 80857,
+        "tmdb_type": "movie"
+      },
+      "description_it": "Lupin e Jigen sono a New York, nella biblioteca civica; cercano informazioni sulla famiglia dello Zar Nicola II di Russia: secondo la storia nel 1916, la Russia possedeva il 20% della riserva mondiale d'oro con le sue 1.240 tonnellate ma nonostante tutto la popolazione era povera ed affamata. Dopo la morte di Rasputin, con il conseguente inizio della rivoluzione russa, la famiglia Romanov venne catturata e giustiziata ad Aketisburg verso il 1917-18. Lupin scopre invece che la famiglia venne salvata dall'esecuzione dal capo della sicurezza Jurovskij. Come ringraziamento, gli vennero regalate 500 tonnellate d'oro, con la missione di portare l'allora piccola Anastasia in America...",
+      "poster_tall": "https://image.tmdb.org/t/p/original/vqFlCGTRR4R3TN1yqaXkAFcGz8v.jpg",
+      "poster_wide": "https://image.tmdb.org/t/p/original/aqFvkH71z0lRlZfmNR5s80PGOWS.jpg",
+      "genres": [
+        "Azione",
+        "Animazione",
+        "Commedia",
+        "Crime"
+      ],
+      "rating": 6.2,
+      "audio_locales": [
+        "it-IT"
+      ],
+      "subtitle_locales": [
+        "it-IT"
+      ],
+      "languages_assumed": false,
+      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2ebb7da9-157a-1e82-71ff-7a519628359c",
       "maturity_rating": "T",
       "episode_count": 1
     },
@@ -3605,28 +3605,6 @@
       "episode_count": 1
     },
     {
-      "ag_id": "ts312683",
-      "title": "Tensei kenja no isekai Life ~Dai ni no shokugyô wo ete, sekai saikyô ni nari mashita~",
-      "year": 2022,
-      "matched_crunchyroll_id": null,
-      "external_ids": {},
-      "description_it": "",
-      "poster_tall": "",
-      "poster_wide": "",
-      "genres": [],
-      "rating": null,
-      "audio_locales": [
-        "ja-JP"
-      ],
-      "subtitle_locales": [
-        "it-IT"
-      ],
-      "languages_assumed": false,
-      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c7a7f7cd-ef06-4894-b68f-fa165967ac80",
-      "maturity_rating": "T",
-      "episode_count": 0
-    },
-    {
       "ag_id": "ts418967",
       "title": "Haigakura",
       "year": 2024,
@@ -3685,24 +3663,16 @@
       "episode_count": 4
     },
     {
-      "ag_id": "ts412408",
-      "title": "Sokushi Cheat ga Saikyôsugite, Isekai no Yatsura ga Marude Aite ni Naranain Desu ga",
-      "year": 2024,
+      "ag_id": "ts312683",
+      "title": "Tensei kenja no isekai Life ~Dai ni no shokugyô wo ete, sekai saikyô ni nari mashita~",
+      "year": 2022,
       "matched_crunchyroll_id": null,
-      "external_ids": {
-        "tmdb_id": 236144,
-        "tmdb_type": "tv"
-      },
-      "description_it": "Yogiri Takatou stava dormendo sull'autobus durante una gita scolastica, ma al suo risveglio si trova davanti un drago che lo sta attaccando. Nel bus sono rimasti solo lui e la sua compagna Tomochika Dannoura, che lo informa che si trovano in un altro mondo e, mentre lui dormiva, il resto della classe è scappato grazie ai poteri ottenuti da una misteriosa donna apparsa improvvisamente, Sion. Loro due, invece, sono stati abbandonati perché considerati incapaci. Ma Sion ignora che in realtà possiedono dei poteri che superano ogni limite di questo mondo!",
-      "poster_tall": "https://image.tmdb.org/t/p/original/vOIdsYCy3Kd6KeyKRM3IyXOzH3c.jpg",
-      "poster_wide": "https://image.tmdb.org/t/p/original/zN6kspmbYSwR8nmNeKvD4efNnxj.jpg",
-      "genres": [
-        "Action & Adventure",
-        "Animazione",
-        "Commedia",
-        "Sci-Fi & Fantasy"
-      ],
-      "rating": 6.362,
+      "external_ids": {},
+      "description_it": "",
+      "poster_tall": "",
+      "poster_wide": "",
+      "genres": [],
+      "rating": null,
       "audio_locales": [
         "ja-JP"
       ],
@@ -3710,9 +3680,9 @@
         "it-IT"
       ],
       "languages_assumed": false,
-      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2ecceff4-f463-45d2-afde-6f83b0d828be",
-      "maturity_rating": "14+",
-      "episode_count": 12
+      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c7a7f7cd-ef06-4894-b68f-fa165967ac80",
+      "maturity_rating": "T",
+      "episode_count": 0
     },
     {
       "ag_id": "tm65451",
@@ -3745,6 +3715,36 @@
       "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e6bb838b-5891-eedc-39de-f7877a08188c",
       "maturity_rating": "12+",
       "episode_count": 1
+    },
+    {
+      "ag_id": "ts412408",
+      "title": "Sokushi Cheat ga Saikyôsugite, Isekai no Yatsura ga Marude Aite ni Naranain Desu ga",
+      "year": 2024,
+      "matched_crunchyroll_id": null,
+      "external_ids": {
+        "tmdb_id": 236144,
+        "tmdb_type": "tv"
+      },
+      "description_it": "Yogiri Takatou stava dormendo sull'autobus durante una gita scolastica, ma al suo risveglio si trova davanti un drago che lo sta attaccando. Nel bus sono rimasti solo lui e la sua compagna Tomochika Dannoura, che lo informa che si trovano in un altro mondo e, mentre lui dormiva, il resto della classe è scappato grazie ai poteri ottenuti da una misteriosa donna apparsa improvvisamente, Sion. Loro due, invece, sono stati abbandonati perché considerati incapaci. Ma Sion ignora che in realtà possiedono dei poteri che superano ogni limite di questo mondo!",
+      "poster_tall": "https://image.tmdb.org/t/p/original/vOIdsYCy3Kd6KeyKRM3IyXOzH3c.jpg",
+      "poster_wide": "https://image.tmdb.org/t/p/original/zN6kspmbYSwR8nmNeKvD4efNnxj.jpg",
+      "genres": [
+        "Action & Adventure",
+        "Animazione",
+        "Commedia",
+        "Sci-Fi & Fantasy"
+      ],
+      "rating": 6.362,
+      "audio_locales": [
+        "ja-JP"
+      ],
+      "subtitle_locales": [
+        "it-IT"
+      ],
+      "languages_assumed": false,
+      "deep_link_url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2ecceff4-f463-45d2-afde-6f83b0d828be",
+      "maturity_rating": "14+",
+      "episode_count": 12
     },
     {
       "ag_id": "ts88978",
@@ -3790,7 +3790,7 @@
         "Animazione",
         "Commedia"
       ],
-      "rating": 8.337,
+      "rating": 8.311,
       "audio_locales": [
         "ja-JP"
       ],
@@ -3878,7 +3878,7 @@
         "Commedia",
         "Sci-Fi & Fantasy"
       ],
-      "rating": 7.6,
+      "rating": 7.622,
       "audio_locales": [
         "en-US",
         "ja-JP"
@@ -4415,7 +4415,7 @@
         "Animazione",
         "Commedia"
       ],
-      "rating": 6.7,
+      "rating": 6.6,
       "audio_locales": [
         "ja-JP"
       ],
@@ -5952,7 +5952,7 @@
         "Azione",
         "Avventura"
       ],
-      "rating": 7.0,
+      "rating": 6.963,
       "audio_locales": [
         "it-IT",
         "ja-JP"
@@ -6911,7 +6911,7 @@
         "Animazione",
         "Avventura"
       ],
-      "rating": 6.677,
+      "rating": 6.66,
       "audio_locales": [
         "it-IT",
         "ja-JP"
@@ -7230,7 +7230,7 @@
         "Avventura",
         "Fantasy"
       ],
-      "rating": 7.2,
+      "rating": 7.165,
       "audio_locales": [
         "it-IT",
         "ja-JP"
@@ -7291,7 +7291,7 @@
         "Azione",
         "Avventura"
       ],
-      "rating": 7.496,
+      "rating": 7.492,
       "audio_locales": [
         "it-IT",
         "ja-JP"
@@ -7382,7 +7382,7 @@
         "Animazione",
         "Avventura"
       ],
-      "rating": 6.8,
+      "rating": 6.841,
       "audio_locales": [
         "it-IT",
         "ja-JP"
@@ -7533,7 +7533,7 @@
         "Commedia",
         "Fantasy"
       ],
-      "rating": 7.1,
+      "rating": 7.043,
       "audio_locales": [
         "it-IT",
         "ja-JP"
@@ -7563,7 +7563,7 @@
         "Animazione",
         "Avventura"
       ],
-      "rating": 6.7,
+      "rating": 6.66,
       "audio_locales": [
         "it-IT",
         "ja-JP"
@@ -7711,7 +7711,7 @@
         "Commedia",
         "Fantasy"
       ],
-      "rating": 7.1,
+      "rating": 7.058,
       "audio_locales": [
         "it-IT",
         "ja-JP"
@@ -7957,7 +7957,7 @@
         "Avventura",
         "Azione"
       ],
-      "rating": 6.8,
+      "rating": 6.805,
       "audio_locales": [
         "it-IT",
         "ja-JP"
@@ -8205,7 +8205,7 @@
         "Avventura",
         "Commedia"
       ],
-      "rating": 6.88,
+      "rating": 6.68,
       "audio_locales": [
         "it-IT",
         "ja-JP"
